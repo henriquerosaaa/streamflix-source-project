@@ -1,0 +1,30 @@
+# Cache da API
+cache/
+
+# Banco de dados SQLite
+database/store/
+database/*.sqlite
+database/*.db
+
+# Logs
+logs/
+
+# Variáveis de ambiente e configurações sensíveis
+.env
+.env.*
+
+# Dependências e vendors
+vendor/
+node_modules/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários e de editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.log
