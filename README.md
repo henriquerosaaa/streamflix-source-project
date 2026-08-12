@@ -94,6 +94,11 @@ Site de streaming estilo Netflix com tema dark/clean e detalhes em verde vibrant
 - A API não fornece detalhes (elenco/sinopse); a página de detalhes usa o título/capa recuperados da API e exibe um resumo estático.
 - Font Awesome e Google Fonts (Inter) são carregados via CDN — é necessário acesso à internet no navegador.
 
+
+
+Imagem do site:
+![StreamFlix](https://repository-images.githubusercontent.com/1332378677/b7266ddf-4a1a-422c-b8a0-d0efa34efebe)
+
 ## 📄 Licença
 
 Uso livre para fins educacionais/pessoais. O conteúdo exibido pertence aos respectivos proprietários; a API é de terceiros e pode mudar sem aviso.
